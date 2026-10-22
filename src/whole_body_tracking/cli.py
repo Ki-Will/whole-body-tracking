@@ -14,6 +14,8 @@ from .tracking.manager import TrackManager
 from .visualization import FPSMeter, draw_overlay
 
 
+import utils.transport
+import utils.session
 def build_parser():
     parser = argparse.ArgumentParser(prog="whole-body-tracking")
     sub = parser.add_subparsers(dest="command", required=True)
