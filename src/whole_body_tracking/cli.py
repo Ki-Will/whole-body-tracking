@@ -55,6 +55,8 @@ def main():
     args = build_parser().parse_args()
     if args.command == "enroll":
         from .enrollment import enroll
+import utils.transport
+import utils.session
         if args.samples < 3:
             raise SystemExit("--samples must be at least 3")
         return enroll(args.name, args.camera, args.face_model, args.arcface_model, args.face_database, args.samples)
